@@ -258,7 +258,10 @@
     "archiveHint": "Vergangene Events wandern am Folgetag ins Archiv."
   },
   "event": {
-    "setlistCount": "{{ count }} Stücke in der Setlist",
+    "setlistCount": {
+      "one": "1 Stück in der Setlist",
+      "other": "{{ count }} Stücke in der Setlist"
+    },
     "setlist": "Setlist ({{ count }})",
     "orderHint": "Reihenfolge per Ziehen oder mit den Pfeil-Buttons ändern, dann speichern.",
     "discard": "Änderungen verwerfen",

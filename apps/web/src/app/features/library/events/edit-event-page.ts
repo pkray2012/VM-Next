@@ -23,6 +23,7 @@ import { VmButton, VmCard, VmField, VmFieldLabel, VmIconButton, VmInput, VmSwitc
 import { ActionRunner, ConfirmService } from '../../../core/actions/action-runner';
 import { ApiClient } from '../../../core/api/api-client';
 import { SessionStore } from '../../../core/auth/session.store';
+import { PluralPipe } from '../../../core/i18n/plural.pipe';
 import { PageProblem } from '../../../shared/ui/page-problem';
 import { KeepFocus } from '../../../shared/ui/keep-focus';
 import { FormDialog } from '../../../shared/ui/form-dialog';
@@ -46,6 +47,7 @@ type Item = Pick<SetlistEntry, 'scoreId' | 'title' | 'composer'>;
     RouterLink,
     NgIcon,
     TranslocoPipe,
+    PluralPipe,
     VmButton, VmIconButton,
     VmInput,
     PageProblem,
